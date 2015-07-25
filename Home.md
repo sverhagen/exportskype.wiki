@@ -1,0 +1,1 @@
+Little tool to export Skype chat history to another format. Implemented format is Trillian XML log format.
